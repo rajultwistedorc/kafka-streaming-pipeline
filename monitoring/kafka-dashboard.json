@@ -1,0 +1,9 @@
+{
+  "title": "Kafka Cluster Overview",
+  "uid": "kafka-overview",
+  "panels": [
+    {"title": "Messages In Per Sec", "type": "timeseries", "targets": [{"expr": "kafka_server_brokertopicmetrics_messagesinpersec"}]},
+    {"title": "Consumer Lag", "type": "timeseries", "targets": [{"expr": "kafka_consumergroup_lag"}]}
+  ],
+  "schemaVersion": 39
+}
