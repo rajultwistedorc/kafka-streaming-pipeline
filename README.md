@@ -35,3 +35,8 @@ MIT
 
 ### Kafka UI
 ![Kafka UI](screenshots/kafka-ui.png)
+
+## Live Screenshots
+
+### Kafka UI
+![Kafka UI](screenshots/kafka-ui.png)
