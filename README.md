@@ -30,3 +30,8 @@ open http://localhost:8080  # Kafka UI
 ## License
 
 MIT
+
+## Live Screenshots
+
+### Kafka UI
+![Kafka UI](screenshots/kafka-ui.png)
